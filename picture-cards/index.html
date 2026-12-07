@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="小小練習島的英文圖卡。看圖、聽發音，練習 28 個主題的英文單字。">
+  <title>英文圖卡｜小小練習島</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../island-practice.css">
+  <link rel="stylesheet" href="./cards.css">
+  <script src="./data.js" defer></script>
+  <script src="./cards.js" defer></script>
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="brand" href="../learn.html"><span aria-hidden="true">🏝️</span> 小小練習島</a>
+    <a href="../learn.html#games">回遊戲區</a>
+  </header>
+  <main class="wrap cards">
+    <h1>英文圖卡</h1>
+    <div class="controls">
+      <label for="theme">選主題</label>
+      <select id="theme"></select>
+      <span id="count"></span>
+    </div>
+    <progress id="progress" aria-label="本主題進度"></progress>
+    <article class="flashcard" aria-labelledby="word" aria-describedby="meaning">
+      <div class="picture-frame"><div id="picture" aria-hidden="true"></div></div>
+      <div class="word-area" aria-live="polite" aria-atomic="true">
+        <h2 id="word" lang="en-US"></h2>
+        <p id="meaning"></p>
+      </div>
+      <button type="button" class="primary speak" id="speak"><span aria-hidden="true">🔊</span> 聽發音</button>
+      <p id="audio-status" role="status"></p>
+    </article>
+    <nav class="flip" aria-label="字卡翻頁">
+      <button type="button" id="previous">上一張</button>
+      <button type="button" id="next">下一張</button>
+    </nav>
+    <noscript><p>請開啟 JavaScript，即可翻閱字卡與播放發音。</p></noscript>
+    <footer class="credits">
+      圖卡改編自《English Picture Cards 英文圖卡》。圖示多數來自
+      <a href="https://openmoji.org/">OpenMoji 17.0</a>，由 HfG Schwäbisch Gmünd 設計社群及貢獻者製作。
+      圖卡內容採 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 授權。
+    </footer>
+  </main>
+</body>
+</html>

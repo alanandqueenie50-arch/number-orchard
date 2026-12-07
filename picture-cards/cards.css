@@ -1,0 +1,133 @@
+.cards {
+  max-width: 620px;
+  padding-bottom: 24px;
+}
+
+.cards h1 {
+  margin-bottom: 14px;
+  font-size: clamp(30px, 6vw, 46px);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+}
+
+.controls select {
+  appearance: none;
+  width: 100%;
+  min-height: 46px;
+  padding: 6px 32px 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background:
+    linear-gradient(45deg, transparent 50%, var(--teal) 50%) right 16px center / 6px 6px no-repeat,
+    linear-gradient(135deg, var(--teal) 50%, transparent 50%) right 10px center / 6px 6px no-repeat,
+    #fffdf8;
+  color: var(--ink);
+  font: inherit;
+}
+
+.controls select:focus-visible {
+  outline: 3px dashed #6744b7;
+  outline-offset: 2px;
+}
+
+#count {
+  min-width: 4.5em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.cards progress {
+  display: block;
+  margin: 9px 0 12px;
+  height: 9px;
+}
+
+.flashcard {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: clamp(13px, 3vw, 24px);
+  border: 1px solid #b7cdb2;
+  border-radius: 28px;
+  background: #fffefa;
+  text-align: center;
+}
+
+.picture-frame {
+  display: grid;
+  place-items: center;
+  width: min(100%, 420px);
+  height: clamp(90px, 25vh, 204px);
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fffdf8;
+  border: 1px solid #eadfca;
+}
+
+#picture {
+  width: clamp(90px, 24vh, 192px);
+  max-width: 100%;
+  aspect-ratio: 1;
+  background-repeat: no-repeat;
+}
+
+.word-area {
+  width: 100%;
+}
+
+#word {
+  font-size: clamp(26px, 7vw, 48px);
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+#meaning {
+  margin-top: 4px;
+  font-size: clamp(18px, 4.5vw, 24px);
+  font-weight: 750;
+}
+
+.speak {
+  min-width: min(100%, 180px);
+  min-height: 52px;
+  gap: 8px;
+  font-size: 1.17rem;
+}
+
+#audio-status:empty {
+  display: none;
+}
+
+.flip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.flip button {
+  min-height: 52px;
+  font-size: 1.1rem;
+}
+
+#next {
+  background: var(--yellow);
+  border-color: #c7a74a;
+}
+
+.credits {
+  margin-top: 15px;
+  color: #52655a;
+  font-size: 0.83rem;
+}
+
+@media (max-width: 380px) {
+  .controls { gap: 5px; }
+  .controls label { font-size: .92rem; }
+}
